@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MemoryKeeper</string>
+    <string name="search_hint">Search entries…</string>
+    <string name="add_image">Add Image</string>
+    <string name="change_image">Change Image</string>
+    <string name="remove_image">Remove Image</string>
+    <string name="save">Save</string>
+    <string name="filter">Filter</string>
+    <string name="clear_filters">Clear filters</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="entry_not_found">Entry not found</string>
+</resources>

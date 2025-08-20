@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/journalListFragment">
+
+    <fragment
+        android:id="@+id/journalListFragment"
+        android:name="com.memorykeeper.journal.ui.fragment.JournalListFragment"
+        android:label="Journal">
+        <action
+            android:id="@+id/action_journalListFragment_to_entryDetailFragment"
+            app:destination="@id/entryDetailFragment" />
+        <action
+            android:id="@+id/action_journalListFragment_to_addEditEntryFragment"
+            app:destination="@id/addEditEntryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/entryDetailFragment"
+        android:name="com.memorykeeper.journal.ui.fragment.EntryDetailFragment"
+        android:label="Entry Detail">
+        <argument
+            android:name="entryId"
+            app:argType="long" />
+        <action
+            android:id="@+id/action_entryDetailFragment_to_addEditEntryFragment"
+            app:destination="@id/addEditEntryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditEntryFragment"
+        android:name="com.memorykeeper.journal.ui.fragment.AddEditEntryFragment"
+        android:label="Add/Edit Entry">
+        <argument
+            android:name="entryId"
+            app:argType="string"
+            app:nullable="true"
+            android:defaultValue="@null" />
+    </fragment>
+
+</navigation>
